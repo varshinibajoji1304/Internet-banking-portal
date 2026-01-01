@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pay Metro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="transfer-box">
+    <h2>Metro Recharge</h2>
+
+    <!-- Metro Image -->
+    <img class="service-img"
+         src="https://cdn-icons-png.flaticon.com/512/3448/3448336.png"
+         alt="Metro">
+
+    <input type="text" id="metroCard" placeholder="Metro Card Number">
+    <input type="number" id="metroAmount" placeholder="Amount">
+
+    <button onclick="payMetro()">Pay</button>
+
+    <!-- Message (initially empty) -->
+    <p id="msg"></p>
+
+    <a href="dashboard.html">Back to Dashboard</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

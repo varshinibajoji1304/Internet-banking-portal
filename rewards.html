@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rewards & Coupons</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="logo">MyBank</div>
+    <div class="nav-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="transfer.html">Send Money</a>
+      <a href="rewards.html">Rewards</a>
+      <a href="metro.html">Pay Metro</a>
+      <a href="flights.html">Flights</a>
+      <a href="index.html">Logout</a>
+    </div>
+  </div>
+
+  <div class="dashboard">
+    <h2>My Rewards</h2>
+
+    <div class="card">
+      <p>Total Reward Points</p>
+      <h3>1,250</h3>
+    </div>
+
+    <!-- COUPON 1 -->
+    <div class="coupon-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3448/3448336.png">
+      <div class="coupon-info">
+        <h4>₹200 Cashback</h4>
+        <p>On Metro Recharge</p>
+        <span class="code" id="c1">METRO200</span>
+        <div class="coupon-actions">
+          <button onclick="copyCode('c1')">Copy</button>
+          <button onclick="redeemCoupon('METRO200')">Redeem</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- COUPON 2 -->
+    <div class="coupon-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png">
+      <div class="coupon-info">
+        <h4>₹500 Off</h4>
+        <p>On Flight Booking</p>
+        <span class="code" id="c2">FLY500</span>
+        <div class="coupon-actions">
+          <button onclick="copyCode('c2')">Copy</button>
+          <button onclick="redeemCoupon('FLY500')">Redeem</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- COUPON 3 -->
+    <div class="coupon-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png">
+      <div class="coupon-info">
+        <h4>10% Cashback</h4>
+        <p>On Bank Transfers</p>
+        <span class="code" id="c3">BANK10</span>
+        <div class="coupon-actions">
+          <button onclick="copyCode('c3')">Copy</button>
+          <button onclick="redeemCoupon('BANK10')">Redeem</button>
+        </div>
+      </div>
+    </div>
+
+    <p id="rewardMsg"></p>
+
+    <a href="dashboard.html">Back to Dashboard</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

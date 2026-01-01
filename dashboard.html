@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">MyBank</div>
+    <div class="nav-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="transfer.html">Send Money</a>
+      <a href="rewards.html">Rewards</a>
+      <a href="metro.html">Pay Metro</a>
+      <a href="flights.html">Flights</a>
+      <a href="index.html">Logout</a>
+    </div>
+  </div>
+
+  <div class="dashboard">
+    <h2>Welcome, Customer</h2>
+
+    <div class="card">
+      <p>Account Balance</p>
+      <h3 id="balance">₹ 0</h3>
+    </div>
+
+    <h3>Recent Transactions</h3>
+    <table id="transactionTable"></table>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    showBalance();
+    showTransactions();
+  </script>
+
+</body>
+</html>

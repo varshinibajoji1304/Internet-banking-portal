@@ -1,0 +1,327 @@
+/* ===============================
+   GLOBAL RESET & THEME
+================================ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+:root {
+  --primary: #0d47a1;
+  --secondary: #1976d2;
+  --accent: #42a5f5;
+  --light: #e3f2fd;
+}
+
+/* ===============================
+/* ===============================
+   WEBSITE BACKGROUND (CUSTOM IMAGE)
+================================ */
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  /* Background image with dark overlay */
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.65)
+    ),
+    url("bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+
+/* ===============================
+   NAVBAR
+================================ */
+.navbar {
+  background: rgba(13, 71, 161, 0.95);
+  backdrop-filter: blur(6px);
+  padding: 14px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #fff;
+  margin-left: 22px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  opacity: 0.85;
+}
+
+/* ===============================
+   GLASSMORPHISM CARDS (IMPORTANT)
+================================ */
+.login-box,
+.transfer-box,
+.dashboard {
+  width: 420px;
+  margin: 70px auto;
+  padding: 30px;
+
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+}
+
+/* ===============================
+   HEADINGS
+================================ */
+h2 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: var(--primary);
+  margin: 15px 0;
+  text-align: center;
+}
+
+/* ===============================
+   INPUTS
+================================ */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: 1px solid #cfd8dc;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--secondary);
+  box-shadow: 0 0 6px rgba(25,118,210,0.3);
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, var(--secondary), var(--primary));
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* ===============================
+   BALANCE CARD
+================================ */
+.card {
+  background: linear-gradient(135deg, var(--secondary), var(--accent));
+  color: #fff;
+  padding: 22px;
+  border-radius: 16px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.card p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.card h3 {
+  font-size: 28px;
+  margin-top: 5px;
+  color: #fff;
+}
+
+/* ===============================
+   TABLE (TRANSACTIONS)
+================================ */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+th {
+  background: var(--light);
+  color: var(--primary);
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+tr:hover {
+  background: #f5faff;
+}
+
+/* ===============================
+   SERVICE IMAGES (METRO / FLIGHT)
+================================ */
+.service-img {
+  width: 90px;
+  display: block;
+  margin: 10px auto 20px;
+}
+
+/* ===============================
+   FLIGHT RESULTS
+================================ */
+.flight-card {
+  background: #f1f8ff;
+  padding: 14px;
+  margin: 12px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ===============================
+   REWARDS COUPONS
+================================ */
+.coupon-card {
+  display: flex;
+  align-items: center;
+  background: #f9fbff;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 14px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.coupon-card img {
+  width: 55px;
+  margin-right: 15px;
+}
+
+.coupon-info {
+  flex: 1;
+}
+
+.coupon-card h4 {
+  margin-bottom: 5px;
+  color: var(--primary);
+}
+
+.coupon-card p {
+  font-size: 13px;
+  color: #555;
+}
+
+.code {
+  display: inline-block;
+  margin-top: 6px;
+  background: var(--light);
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: var(--secondary);
+}
+
+/* Coupon Buttons */
+.coupon-actions {
+  margin-top: 8px;
+}
+
+.coupon-actions button {
+  width: auto;
+  padding: 6px 12px;
+  margin-right: 8px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.coupon-actions button:first-child {
+  background: var(--light);
+  color: var(--secondary);
+}
+
+.coupon-actions button:last-child {
+  background: var(--secondary);
+  color: #fff;
+}
+
+/* ===============================
+   LINKS & MESSAGES
+================================ */
+a {
+  display: block;
+  text-align: center;
+  margin-top: 18px;
+  color: var(--secondary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+#error {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#msg,
+#rewardMsg {
+  color: green;
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 480px) {
+  .login-box,
+  .transfer-box,
+  .dashboard {
+    width: 90%;
+    margin: 40px auto;
+  }
+
+  .nav-links a {
+    margin-left: 12px;
+    font-size: 13px;
+  }
+}
